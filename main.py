@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Revision: grams and dilution ratio re-checked before submission.
 """Entry for The 3-Minute Barista Cold Brew Concentrate Formula.
 
 Exact grams, a grind cue, a steep time, a dilution ratio and
